@@ -1,0 +1,1 @@
+Consumes piped clipboard manifests for env templates and frontend import edges, flagging circular references via stderr and non-zero exit codes in constant memory.
