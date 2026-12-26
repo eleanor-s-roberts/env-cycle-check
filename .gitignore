@@ -1,0 +1,6 @@
+# eleanor-s-roberts/env-cycle-check
+node_modules/
+dist/
+Thumbs.db
+build/
+*.swo
